@@ -156,6 +156,8 @@
   main { container-type: inline-size; }
   @media (min-width: 601px) {
     main > :not(header):not(#_), header > :not(h1):not(.lang) { margin-left: calc(.2038 * min(90cqw, 29.7rem)); }
+    header { border-bottom: 0; padding-bottom: 0; }
+    header::after { content: ""; display: block; margin: 1.5rem 0 0 calc(.2038 * min(90cqw, 29.7rem)); border-top: 1px solid var(--rule); }
   }
   h1 { font-weight: 700; font-size: 2.6rem; margin: 0 0 .5rem; letter-spacing: .02em; }
   h2 {
