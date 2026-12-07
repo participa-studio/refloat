@@ -135,6 +135,11 @@
   }
   .js .bg__slide--first { background-image: none; }
   #photo-credit { transition: opacity .6s ease; }
+  /* ReFloat mark as a watermark in the bottom-right corner of the photos; only where the panel leaves that corner free */
+  .bg__mark { display: none; }
+  @media (min-width: 1000px) {
+    .bg__mark { display: block; position: absolute; z-index: 1; right: 2.5rem; bottom: 2.5rem; width: 4.5rem; height: auto; color: #fff; opacity: .6; pointer-events: none; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .bg__slide, #photo-credit { transition: none; }
   }
@@ -225,6 +230,7 @@
 <body>
 <div class="bg" aria-hidden="true" data-base="../images/">
   <div class="bg__slide bg__slide--first is-active"></div>
+  <svg class="bg__mark" xmlns="http://www.w3.org/2000/svg" viewBox="24 23 234 234" aria-hidden="true" focusable="false"><g fill="currentColor"><g><path d="M198.03,164.07c37.9.77,52.31-12.13,59.83-22.22,0-.41.02-.83.02-1.24,0-64.51-52.3-116.81-116.81-116.81S28.62,71.86,24.53,132.66c57.23-35.88,123.19,30.38,173.5,31.41ZM157.87,103.73s0,0,0-.01c1.39-15.84,15.35-27.55,31.19-26.16,15.84,1.39,27.55,15.35,26.16,31.19,0,0,0,0,0,.01-1.39,15.84-15.35,27.55-31.19,26.16-15.84-1.39-27.55-15.35-26.16-31.19Z"/><path d="M128.12,179.12c32.66,29.9,72.27,41.25,101.29,37.88,8.23-9.51,14.96-20.37,19.8-32.2,0,0-23.8,15.51-73.69.1-42.21-13.04-100.41-79.28-151.26-44.08,0,2.69.11,5.35.29,7.99,42.18-24.29,82.81,11.3,103.57,30.31Z"/><g><path d="M92.37,215.29c-15.81-26.86-29.38-57.58-64.01-43.97,11.59,42.62,46.69,75.55,90.52,83.98-12.66-13.69-20.4-29.63-26.51-40.01Z"/><path d="M108.8,206.92c17.54,25.87,38.21,40.9,54.91,48.29,10.91-2.15,21.28-5.81,30.87-10.76-37.45-6.08-66.44-39.52-94.8-69.93-23.45-25.14-53.72-30.43-74.38-17.58.35,2.49.78,4.95,1.28,7.39,42.17-19.29,68.1,21.93,82.12,42.61Z"/></g></g></g></svg>
 </div>
 <main>
   <header>
