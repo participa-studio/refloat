@@ -190,8 +190,8 @@
   main { position: relative; }
   .lang { position: absolute; top: 1.5rem; right: 1.75rem; font: 700 .75rem/1 var(--font); letter-spacing: .1em; margin: 0; }
   .lang a { color: var(--muted); text-decoration: none; }
-  .lang a[aria-current="page"] { color: var(--ink); }
-  .lang a:hover { color: var(--accent); }
+  .lang a[aria-current="page"] { color: var(--accent); }
+  .lang a:not([aria-current]):hover { color: var(--ink); }
   @media (max-width: 600px) { .lang { float: none; text-align: right; margin: 0 0 .75rem; } }
   .lede { font-size: 1.25rem; margin: 0 0 .5rem; }
   .sub { margin: 0; color: var(--muted); }
